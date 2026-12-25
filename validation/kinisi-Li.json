@@ -1,0 +1,17 @@
+{
+  "kinisi": "2.1.0",
+  "gemdat": "1.10.0",
+  "case": "Li",
+  "dimension": "xy",
+  "seed": 42,
+  "start_ps": 3,
+  "dt_count": 140,
+  "samples": 3200,
+  "mean_cm2_s": 1.2340755202624254e-05,
+  "sd_cm2_s": 1.1494214089720303e-06,
+  "tutorial_only": true,
+  "physical_interpretation_supported": null,
+  "direct_xy_max_error_A2": 5.329070518200751e-15,
+  "documentation_mean_cm2_s": 1.17e-05,
+  "relative_difference": 0.054765401933696944
+}

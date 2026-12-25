@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ioncli"
+dynamic = ["version"]
+description = "Inspect ion self-diffusion with unit checks, fit diagnostics and verifiable run records"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=1.24"]
+keywords = ["molecular-dynamics", "diffusion", "materials-science", "MSD", "CLI"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.scripts]
+ioncli = "ioncli.cli:main"
+
+[tool.setuptools]
+packages = ["ioncli"]
+
+[tool.setuptools.dynamic]
+# The root-level ioncli.py is a compatibility launcher, so name the package file explicitly.
+version = {attr = "ioncli.__init__.VERSION"}
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

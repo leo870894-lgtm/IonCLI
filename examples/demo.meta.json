@@ -1,0 +1,8 @@
+{
+  "trajectory_sha256": "afac955cb0458bf866e01edc9ad684ef5a3da67b8114520c60105365a294e88d",
+  "source": "Synthetic example only. The 2 fs x 50 breakdown illustrates the archived 0.1 ps interval.",
+  "length_unit": "angstrom",
+  "coordinates": "unwrapped",
+  "step_fs": 2,
+  "save_every": 50
+}

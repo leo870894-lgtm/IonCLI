@@ -1,0 +1,14 @@
+{
+  "kinisi": "2.1.0",
+  "gemdat": "1.10.0",
+  "case": "Na",
+  "dimension": "xyz",
+  "seed": 42,
+  "start_ps": 1,
+  "dt_count": 2000,
+  "samples": 3200,
+  "mean_cm2_s": 2.472189523700015e-06,
+  "sd_cm2_s": 1.1920354505028143e-06,
+  "tutorial_only": true,
+  "physical_interpretation_supported": false
+}
